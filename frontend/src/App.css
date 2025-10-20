@@ -1,0 +1,10 @@
+.search-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+
+/* Firefox fallback */
+.search-input {
+  -moz-appearance: textfield;
+}
